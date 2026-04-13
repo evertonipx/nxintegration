@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"sendHttpRequest\\\\|HttpDomainName\\\\|IHttpRequestCompletionHandler\" d:VSCODEGithHubNXserver_plugin_sdk --include=*.cpp --include=*.h)",
+      "Bash(xargs grep:*)",
+      "Bash(grep -r \"/rest/\\\\|/api/\" d:VSCODEGithHubNXserver_plugin_sdk --include=*.h --include=*.cpp)",
+      "Bash(grep -r \"objectType\\\\|setColor\\\\|PUT\\\\|PATCH\" d:VSCODEGithHubNXserver_plugin_sdk --include=*.md --include=*.h --include=*.cpp)",
+      "Bash(grep -r \"objectType\\\\|/objectTypes\\\\|/types\\\\|api.v\" d:VSCODEGithHubNXserver_plugin_sdk --include=*.md --include=*.h --include=*.cpp)"
+    ]
+  }
+}

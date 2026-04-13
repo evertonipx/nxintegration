@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['searchbymotionmaskcapability',['searchByMotionMaskCapability',['../classnxcip_1_1_base_camera_manager.html#a740371ac17d7d53086a936277abf2db3a44eb5dff30b3a2f203d4cdc5d7329fb3',1,'nxcip::BaseCameraManager::searchByMotionMaskCapability()'],['../classnxcip_1_1_base_camera_manager2.html#a618dd4a04ae06ce38f25cb1410566707a14dac6588e022636634d6282ff9b3881',1,'nxcip::BaseCameraManager2::searchByMotionMaskCapability()']]],
+  ['serverboundcapability',['ServerBoundCapability',['../classnxcip_1_1_base_camera_manager.html#a740371ac17d7d53086a936277abf2db3a44a2746d427cea8451500acb31885f35',1,'nxcip::BaseCameraManager']]],
+  ['sharefpscapability',['shareFpsCapability',['../classnxcip_1_1_base_camera_manager.html#a740371ac17d7d53086a936277abf2db3ac46856608a2392f1a8cf82b7af284a84',1,'nxcip::BaseCameraManager']]],
+  ['shareipcapability',['shareIpCapability',['../classnxcip_1_1_base_camera_manager.html#a740371ac17d7d53086a936277abf2db3a3a36287cefe804d924ae9b7e66fa8ae3',1,'nxcip::BaseCameraManager']]],
+  ['sharepixelscapability',['sharePixelsCapability',['../classnxcip_1_1_base_camera_manager.html#a740371ac17d7d53086a936277abf2db3ab8f5a083a20c089363ac38f49b67df59',1,'nxcip::BaseCameraManager']]],
+  ['skipframescapability',['skipFramesCapability',['../classnxcip_1_1_dts_archive_reader.html#a95c14aae41ae6bfbbf80302f2fb3c731a6f4e9fd94777deb3734a1bfafc1378f6',1,'nxcip::DtsArchiveReader']]],
+  ['stdbl',['stDBL',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfaf42838cd23f25c87d9f9988c4b1f59f1',1,'nxcip::AudioFormat']]],
+  ['stdblp',['stDBLP',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfa86178ca21a48055a56bd0a291b36b4bf',1,'nxcip::AudioFormat']]],
+  ['stflt',['stFLT',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfaed165b372d75ef9cb217c3ebd8f99f6e',1,'nxcip::AudioFormat']]],
+  ['stfltp',['stFLTP',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfaf3c2061b6d7520d705bd205dd51ba0c5',1,'nxcip::AudioFormat']]],
+  ['string',['string',['../classnx_1_1kit_1_1_ini_config.html#ab92d8cdd9b97572ff64860ae93f3adcfab45cffe084dd3d20d928bee85e7b0f21',1,'nx::kit::IniConfig']]],
+  ['sts16',['stS16',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfab2fdbdb0bd02d86032e13ff1bf552e35',1,'nxcip::AudioFormat']]],
+  ['sts16p',['stS16P',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfa1e206283da198603e5924c6f8e85f505',1,'nxcip::AudioFormat']]],
+  ['sts32',['stS32',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfacc078124cb53d6de08d18f2157868ed3',1,'nxcip::AudioFormat']]],
+  ['sts32p',['stS32P',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfa5cb1caa7ebd713866036901f3a41be25',1,'nxcip::AudioFormat']]],
+  ['sts64',['stS64',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfac3232123e4fcd4bf528852f56dea5655',1,'nxcip::AudioFormat']]],
+  ['sts64p',['stS64P',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfa2f31979e4b223910afaf6964f91356f8',1,'nxcip::AudioFormat']]],
+  ['stu8',['stU8',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfa864c05b7bafbffd92e591d10c799ddfd',1,'nxcip::AudioFormat']]],
+  ['stu8p',['stU8P',['../structnxcip_1_1_audio_format.html#a143812fbf6b47df9a4cb79f9ad7b4abfa2b8e9d9e7c80d2cbfbc9fd42372e4ecc',1,'nxcip::AudioFormat']]]
+];
